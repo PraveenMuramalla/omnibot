@@ -1,0 +1,32 @@
+    // Project Decision Matrix
+    // https://science.osti.gov/-/media/opa/pdf/processes-and-procedures/project_decision_matrix.pdf
+
+    // Cost Estimating Guide
+    // https://science.osti.gov/-/media/opa/pdf/processes-and-procedures/Cost_Estimating_G_413_3_21_final_05092011.pdf
+
+    // 413 FAQ
+    // https://science.osti.gov/-/media/opa/pdf/processes-and-procedures/Consolidated-FAQs-2024.pdf
+
+    // LBNL PM 413 Framework 
+    // https://sites.google.com/lbl.gov/lbnlprojectmanagementframework/home
+    // has lots of "foldout" info
+
+    // EVMS
+    // https://pmo.lbl.gov/service/evms/
+    // Links go various places
+
+    //"PMO Website": {
+    //    "include": "https://pmo.lbl.gov/*",
+    //    "type": "wordpress"
+    //}
+
+    // RPM PM Policy
+    // https://commons.lbl.gov/spaces/rpm2/pages/251429392/Project+Management+Policy
+    // has several PDF 'attachments' - require authorization to load
+
+    // PMO Guides
+    // https://pmo.lbl.gov/resource/pmo-guides/
+    // Links go all over the place
+
+    // PMAB documents and charter
+    // https://pmo.lbl.gov/service/pmab-pmab-cp/

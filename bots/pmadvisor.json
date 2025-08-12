@@ -1,0 +1,94 @@
+{
+    
+    "sources": {
+
+        "DOE Order 413.3B: Program and Project Management for the Acquisition of Capital Assets": {
+            "include": "pm-docs/doe-413.3b.pdf",
+            "source": "https://science.osti.gov/-/media/opa/pdf/processes-and-procedures/doe/DOE_Order_413-3B.pdf",
+            "type": "file"
+        },
+
+        "DOE Order 415.1, Information Technology Project Management": {
+            "include": "pm-docs/o415.1-Chg 2-minchg.pdf",
+            "source": "https://www.directives.doe.gov/directives-documents/400-series/0415.1-BOrder-chg2-minchg/@@images/file",
+            "type": "file"
+        },
+
+        "DOE Order 414.1: Quality Assurance": {
+            "include": "pm-docs/o414.1e.pdf",
+            "source": "https://www.directives.doe.gov/directives-documents/400-series/0414.1-border-e/@@images/file",
+            "type": "file"
+        },
+
+        "DOE Order 420.1, Facility Safety": {
+            "include": "pm-docs/o420.1C-chg3-ltdchg.pdf",
+            "source": "https://www.directives.doe.gov/directives-documents/400-series/0420.1-BOrder-C-chg3-ltdchg/@@images/file",
+            "type": "file"
+        },
+
+        "DOE Order 430.1, Cost Estimating Guide": {
+            "include": "pm-docs/g430.1-1.pdf",
+            "source": "https://www.directives.doe.gov/directives-documents/400-series/0430.01-EGuide-1/@@images/file",
+            "type": "file"
+        },
+
+        "DOE Order 450.2, Integrated Safety Management": {
+            "include": "pm-docs/o450.2Chg1-minchg.pdf",
+            "source": "https://www.directives.doe.gov/directives-documents/400-series/0450.2-BOrder-chg1-MinChg/@@images/file",
+            "type": "file"
+        },
+
+        "DOE Order 470.4, Technical Security Program": {
+            "include": "pm-docs/o470.6-chg1-MinChg.pdf",
+            "source": "https://www.directives.doe.gov/directives-documents/400-series/0470.6-BOrder-chg1-minchg/@@images/file",
+            "type": "file"
+        },
+
+        "DOE Order 251.1, Departmental Directives Program": {
+            "include": "pm-docs/o251.1E_LtdChg1.pdf",
+            "source": "https://www.directives.doe.gov/directives-documents/200-series/0251.1-border-e-chg1-ltdchg/@@images/file",
+            "type": "file"
+        },
+
+        "DOE Order 361.1, Acquisition Career Management Program": {
+            "source": "https://www.directives.doe.gov/directives-documents/300-series/0361-1-border-c-chg2-ltdchg/@@images/file",
+            "include": "pm-docs/0361.1c_Chg2_LtdChg.pdf",
+            "type": "file"
+        },
+
+        "DOE Order 210.2, DOE Corporate Operating Experience Program": {
+            "source": "https://www.directives.doe.gov/directives-documents/200-series/0210.2-BOrder-a/@@images/file",
+            "include": "pm-docs/o210.2a.pdf",
+            "type": "file"
+        },
+
+        "DOE Guide 413.3-15, Project Execution Plans": {
+            "include": "pm-docs/g413.3-15A.pdf",
+            "source": "https://www.directives.doe.gov/directives-documents/400-series/0413.3-EGuide-15A/@@images/file",
+            "type": "file"
+        },
+
+        "DOE Guide 413.3-10, Integrated Project Management using Earned Value Management System": {
+            "source": "https://www.directives.doe.gov/directives-documents/400-series/0413.3-EGuide-10b",
+            "include": "pm-docs/doe-413.3-10b.pdf",
+            "type": "file"
+        },
+
+        "DOE Guide 413.3-21A, Cost Estimating Guide": {
+            "source": "https://www.directives.doe.gov/directives-documents/400-series/0413.3-EGuide-21A/@@images/file",
+            "include": "pm-docs/g413.3-21A.pdf",
+            "type": "file"
+        },
+
+        "PMBOK 7th Edition": {
+            "include": "pm-docs/PMBOK 7th Edition.pdf",
+            "type": "file"
+        }
+    },
+
+    "bot": {
+        "model": "lbl/cborg-chat",
+        "temperature": 0.0
+    }
+
+}

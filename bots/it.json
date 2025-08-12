@@ -1,0 +1,25 @@
+{
+    
+    "sources": {
+
+        "IT Division": {
+            "include": "https://it.lbl.gov/*",
+            "type": "wordpress"
+        },
+
+        "Office of the CIO": "https://commons.lbl.gov/display/cio/*",
+
+        "Cyber Security": "https://commons.lbl.gov/display/cpp/*",
+
+        "Cyber Security - References": {
+            "include": [
+                "https://docs.google.com/document/d/10EB2g6drg9E0viqNyQKjyPe22uhAhdRn8Yko1Y_t1Io/preview",
+                "https://docs.google.com/document/d/1090dk3ufLUSlx8_URXUBkUFRYRnNNJ9O_EaTdESaqlk/preview"
+            ]
+        },
+
+        "IT FAQ": "https://commons.lbl.gov/display/itfaq/*"
+
+    }
+
+}

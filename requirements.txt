@@ -1,0 +1,7 @@
+crawl4ai
+pytz
+python-dateutil
+openai
+smaz-py3
+python-magic
+

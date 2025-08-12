@@ -1,0 +1,105 @@
+{
+
+    "sources": {
+
+        "Data Readiness for AI: A 360-Degree Survey": {
+            "source": "https://dl.acm.org/doi/pdf/10.1145/3722214",
+            "type": "file",
+            "include": "aidr/3722214.pdf"
+        },
+
+        "I/O in Machine Learning Applications on HPC Systems: A 360-degree Survey": {
+            "source": "https://dl.acm.org/doi/pdf/10.1145/3722215",
+            "type": "file",
+            "include": "aidr/3722215.pdf"
+        },
+
+        "AIDRIN 2.0: A Framework to Assess Data Readiness for AI": {
+            "source": "https://arxiv.org/pdf/2505.18213",
+            "type": "file",
+            "include": "aidr/2505.18213v2.pdf"
+        },
+
+        "AI Data Readiness Inspector (AIDRIN) for Quantitative Assessment of Data Readiness for AI": {
+            "source": "https://dl.acm.org/doi/pdf/10.1145/3676288.3676296",
+            "type": "file",
+            "include": "aidr/3676288.3676296.pdf"
+        },
+
+        "Moving Toward the FAIR-R principles: Advancing AI-Ready Data": {
+            "source": "https://papers.ssrn.com/sol3/Delivery.cfm/5164337.pdf?abstractid=5164337&mirid=1",
+            "type": "file",
+            "include": "aidr/ssrn-5164337.pdf"
+        },
+
+        "Building an AI-Ready Data Strategy Using Lakehouse Technology": {
+            "source": "https://al-kindipublishers.org/index.php/jcsts/article/view/9422/8073",
+            "type": "file",
+            "include": "aidr/ai-lakehouse.pdf"
+        },
+
+        "AI-ready data engineering pipelines: A review of medallion architecture and cloud-based integration models": {
+            "source": "https://researchinnovationjournal.com/index.php/AJSRI/article/view/51/40",
+            "type": "file",
+            "include": "aidr/Mohan+et+al_v1i122319350.pdf"
+        },
+
+        "The FAIR Guiding Principles for scientific data management and stewardship": {
+            "source": "https://www.nature.com/articles/sdata201618.pdf",
+            "type": "file",
+            "include": "aidr/sdata201618.pdf"
+        },
+
+        "FAIR Implementation Profile Questionaire": {
+            "source": "https://www.go-fair.org/wp-content/uploads/2021/06/FIP-mini-questionnaire.pdf",
+            "type": "file",
+            "include": "aidr/FIP-mini-questionnaire.pdf"
+        },
+
+        "FAIR Principles": {
+            "include": [
+                "https://www.go-fair.org/fair-principles/f1-meta-data-assigned-globally-unique-persistent-identifiers/",
+                "https://www.go-fair.org/fair-principles/f2-data-described-rich-metadata/",
+                "https://www.go-fair.org/fair-principles/f3-metadata-clearly-explicitly-include-identifier-data-describe/",
+                "https://www.go-fair.org/fair-principles/f4-metadata-registered-indexed-searchable-resource/",
+                "https://www.go-fair.org/fair-principles/metadata-retrievable-identifier-standardised-communication-protocol/",
+                "https://www.go-fair.org/fair-principles/a1-1-protocol-open-free-universally-implementable/",
+                "https://www.go-fair.org/fair-principles/a1-2-protocol-allows-authentication-authorisation-required/",
+                "https://www.go-fair.org/fair-principles/a2-metadata-accessible-even-data-no-longer-available/",
+                "https://www.go-fair.org/fair-principles/i1-metadata-use-formal-accessible-shared-broadly-applicable-language-knowledge-representation/",
+                "https://www.go-fair.org/fair-principles/i2-metadata-use-vocabularies-follow-fair-principles/",
+                "https://www.go-fair.org/fair-principles/i3-metadata-include-qualified-references-metadata/",
+                "https://www.go-fair.org/fair-principles/r1-metadata-richly-described-plurality-accurate-relevant-attributes/",
+                "https://www.go-fair.org/fair-principles/r1-1-metadata-released-clear-accessible-data-usage-license/",
+                "https://www.go-fair.org/fair-principles/r1-2-metadata-associated-detailed-provenance/",
+                "https://www.go-fair.org/fair-principles/r1-3-metadata-meet-domain-relevant-community-standards/",
+                "https://www.go-fair.org/how-to-go-fair/",
+                "https://www.go-fair.org/fair-principles/fairification-process/"
+            ],
+            "type": "wordpress"
+        },
+
+        "Gartner: AI-Ready Data Essentials Roadmap - How to govern, qualify and align data to deliver value with AI": {
+            "include": "aidr/ai-ready-data-roadmap.pdf",
+            "type": "file"
+        },
+
+        "Directions on AI for Science, Energy and Security": {
+            "source": "https://www.anl.gov/sites/www/files/2023-06/AI4SESReport-2023-v5.pdf",
+            "type": "file",
+            "include": "aidr/Mohan+et+al_v1i122319350.pdf"
+        },
+
+        "AI Index Report 2025": {
+            "type": "file",
+            "source": "https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf",
+            "include": "aidr/hai_ai_index_report_2025.pdf"
+        }
+
+    },
+
+    "bot": {
+        "model": "lbl/cborg-deepthought"
+    }
+
+}

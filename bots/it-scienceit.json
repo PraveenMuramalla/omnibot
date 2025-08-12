@@ -1,0 +1,31 @@
+{
+
+    "sources": {
+
+        "IT Division - Science IT": {
+            "include": [
+                "https://it.lbl.gov/service/scienceit/*",
+                "https://it.lbl.gov/service/scienceit/high-performance-computing/",
+                "https://it.lbl.gov/resource/cloud-computing/getting-an-amazon-web-services-and-or-google-cloud-account/",
+                "https://it.lbl.gov/resource/einsteinium-es1-gpu-cluster/*",
+                "https://it.lbl.gov/ai/*"
+            ],
+            "type": "wordpress"
+        },
+
+        "Science IT & HPCS Documentation": {
+            "include": "https://scienceit-docs.lbl.gov/",
+            "type": "markdown",
+            "exclude": [
+            ]
+        },
+
+        "CBorg": "https://cborg.lbl.gov/*",
+
+        "Science IT Github": "https://github.com/lbnl-science-it/",
+
+        "LRC Jobscript Generator": "https://lbnl-science-it.github.io/lrc-jobscript/src/lrc-calculator.html"
+
+    }
+    
+}
